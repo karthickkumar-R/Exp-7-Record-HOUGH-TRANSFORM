@@ -3,9 +3,7 @@
 ## Reg No:212223040087
 
 # Aim:
-```
-     To detect straight lines in a given digital image using the Canny edge detector and Hough Transform technique in Python using OpenCV.
-```
+To detect straight lines in a given digital image using the Canny edge detector and Hough Transform technique in Python using OpenCV.
 
 # Software Used
 Programming Language: Python 3
