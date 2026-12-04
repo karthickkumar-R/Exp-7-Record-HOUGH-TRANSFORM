@@ -91,4 +91,4 @@ plt.show()
 
 
 # Result:
-        Thus, straight lines in the given image were successfully detected using Canny edge detection and the Hough Transform algorithm in Python.
+Thus, straight lines in the given image were successfully detected using Canny edge detection and the Hough Transform algorithm in Python.
