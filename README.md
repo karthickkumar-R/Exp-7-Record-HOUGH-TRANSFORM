@@ -78,5 +78,17 @@ plt.axis('off')
 plt.tight_layout()
 plt.show()
 ```
+# Output:
+<img width="521" height="412" alt="image" src="https://github.com/user-attachments/assets/5f2b128d-a88a-4bc3-afc5-efb18d6e24c8" />
+
+<img width="488" height="403" alt="image" src="https://github.com/user-attachments/assets/81a61e77-f8e3-4822-929c-1d8dc975c881" />
+
+<img width="492" height="402" alt="image" src="https://github.com/user-attachments/assets/cbd5154e-200c-443d-9363-11af7b3418f9" />
+
+<img width="507" height="407" alt="image" src="https://github.com/user-attachments/assets/7855f786-226e-418d-9e97-f6f1a4f5a196" />
+
+
+
+
 # Result:
         Thus, straight lines in the given image were successfully detected using Canny edge detection and the Hough Transform algorithm in Python.
